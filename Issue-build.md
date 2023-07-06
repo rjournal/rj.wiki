@@ -8,4 +8,11 @@ The publishing step consists of creating a corresponding entry in the [rjournal.
 
 Once the issue is ready to be published, the `master` branch is merged into the `published` branch. The action there then generates the `deploy` branch which is served by the official website.
 
+```
+   master    --render-->  render-test    (https://rjournal.github.io)   
+     | merge
+     V
+  published  --render-->  deploy         (https://journal.R-project.org)
+```
+
 Please note that both `deploy` and `render-test` branches are auto-generated, so changes should only be made in the `master` branch (and then merged to `published`). In principle, manual overrides can be done using the `legacy-content` branch which is always copied into the web area after the site is generated, but it is discouraged if fixes can be done in the `master` branch instead.
