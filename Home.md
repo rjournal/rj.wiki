@@ -1,0 +1,1 @@
+This is a public wiki related to the `rj` package - mainly to document steps for the editorial board and process structure as live documents.
